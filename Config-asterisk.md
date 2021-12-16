@@ -92,3 +92,41 @@ File voicemail.conf
 ```
   externip=3.138.198.148 (Public IPv4 address của Instances)
 ```
+
+Chạy asterisk
+
+```
+  sudo asterisk -rvv
+
+  Asterisk 18.1.1, Copyright (C) 1999 - 2018, Digium, Inc. and others.
+ Created by Mark Spencer markster@digium.com
+ Asterisk comes with ABSOLUTELY NO WARRANTY; type 'core show warranty' for details.
+ This is free software, with components licensed under the GNU General Public
+ License version 2 and other licenses; you are welcome to redistribute it under
+ certain conditions. Type 'core show license' for details.
+ Running as user 'asterisk'
+ Running under group 'asterisk'
+ Connected to Asterisk 18.1.1 currently running on asterisk (pid = 107650)
+ asterisk*CLI>
+```
+
+reload sip của asterisk
+
+```
+  reload
+```
+
+Chạy chan_sip.so
+
+```
+  module load chan_sip.so
+```
+
+Kiểm tra các đầu số:
+
+```
+  sip show peers
+```
+
+
+
